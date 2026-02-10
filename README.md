@@ -9,7 +9,7 @@ The dataset contains customer-level transactional data including:
 
 Customer identifiers
 
-Purchase history and frequency
+Purchase history and frequency 
 
 Transaction amounts
 
